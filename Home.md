@@ -1,5 +1,6 @@
 # Welcome to the desertos wiki!
 
-## Git commands
+## Pages
 
+- [Git commands](https://github.com/vovs03/desertos/wiki/Git-commands)
 
